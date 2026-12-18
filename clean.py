@@ -15,3 +15,11 @@ print("\n Print missing value after cleaning:")
 print(df.isna().sum())
 
 df.to_csv("titanic_clean.csv",index=False)
+
+print("\n Survival Rate By sex:-")
+print(df.groupby("sex")["survived"].mean().round(2))
+
+
+print("\n Survival Rate By Ticket Clas:-")
+
+print(df.groupby("pclass")["survived"].mean().round(2))
