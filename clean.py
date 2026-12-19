@@ -23,3 +23,4 @@ print(df.groupby("sex")["survived"].mean().round(2))
 print("\n Survival Rate By Ticket Clas:-")
 
 print(df.groupby("pclass")["survived"].mean().round(2))
+
